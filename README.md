@@ -1,3 +1,5 @@
+
+
 # AIPEXBASE
 
 <p align="center">
@@ -86,6 +88,7 @@ cd backend/src/main/resources
 
 5、本地启动后端服务
 ```bash
+cd backend
 mvn spring-boot:run
 
 服务启动在 http://localhost:8080
@@ -125,4 +128,3 @@ aipexbase 致力于成为 AI 应用开发的基础设施与行业标准，推动
  
 ## 英文版
 [English Docs](./docs/README_en.md)
- 
